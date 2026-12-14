@@ -1,0 +1,691 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NOOR E QALAM | Calligraphy Studio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+ --cream:#fbf8f1;
+ --gold:#a77a3e;
+ --green:#34463a;
+ --ink:#29251f;
+ --muted:#766b5d;
+}
+
+* {
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+}
+
+html { scroll-behavior:smooth; }
+
+body {
+ background:var(--cream);
+ color:var(--ink);
+ font-family:'DM Sans',sans-serif;
+ line-height:1.7;
+}
+
+a { text-decoration:none; color:inherit; }
+
+.topline {
+ background:var(--green);
+ color:#f1dfc2;
+ text-align:center;
+ padding:10px;
+ font-size:10px;
+ letter-spacing:3px;
+}
+
+header {
+ padding:15px 6%;
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ gap:20px;
+ background:#fffdf8;
+ border-bottom:1px solid #e9dfd0;
+ position:sticky;
+ top:0;
+ z-index:10;
+}
+
+.identity {
+ display:flex;
+ align-items:center;
+ gap:13px;
+}
+
+.identity img {
+ width:75px;
+ height:68px;
+ object-fit:cover;
+}
+
+.identity strong {
+ font-family:'Cormorant Garamond',serif;
+ font-size:25px;
+ letter-spacing:2px;
+}
+
+.identity small {
+ display:block;
+ font-size:9px;
+ letter-spacing:3px;
+ color:var(--gold);
+}
+
+nav {
+ display:flex;
+ flex-wrap:wrap;
+ gap:22px;
+}
+
+nav a {
+ font-size:10px;
+ letter-spacing:1.5px;
+ text-transform:uppercase;
+}
+
+nav a:hover { color:var(--gold); }
+
+.hero {
+ padding:65px 7%;
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:50px;
+ align-items:center;
+ background:linear-gradient(120deg,#fffdf8,#eee1cf);
+}
+
+.kicker {
+ color:var(--gold);
+ font-size:10px;
+ letter-spacing:4px;
+ margin-bottom:20px;
+}
+
+.hero h1 {
+ font-family:'Cormorant Garamond',serif;
+ font-size:75px;
+ line-height:1;
+ font-weight:500;
+}
+
+.hero h1 em {
+ color:var(--gold);
+}
+
+.arabic {
+ font-family:'Amiri',serif;
+ color:var(--gold);
+ font-size:40px;
+}
+
+.hero-copy {
+ color:var(--muted);
+ font-size:13px;
+ line-height:2;
+ margin:18px 0 25px;
+}
+
+.btn {
+ display:inline-block;
+ padding:14px 23px;
+ background:var(--green);
+ color:white;
+ font-size:10px;
+ letter-spacing:2px;
+ margin:5px;
+ transition:.3s;
+}
+
+.btn:hover {
+ background:var(--gold);
+ transform:translateY(-3px);
+}
+
+.secondary {
+ background:transparent;
+ color:var(--green);
+ border:1px solid var(--gold);
+}
+
+.hero-photo {
+ padding:12px;
+ background:#fffaf1;
+ border:1px solid #c9ad82;
+ box-shadow:0 20px 45px #46351d22;
+}
+
+.hero-photo img {
+ width:100%;
+ height:430px;
+ object-fit:cover;
+ display:block;
+}
+
+.hero-caption {
+ text-align:center;
+ font-family:'Cormorant Garamond',serif;
+ font-style:italic;
+ color:var(--gold);
+ padding:12px;
+}
+
+.marquee {
+ background:var(--green);
+ color:#ead8b8;
+ text-align:center;
+ padding:22px;
+}
+
+.marquee .arabic { color:#ead8b8; }
+
+.marquee p {
+ font-size:9px;
+ letter-spacing:3px;
+}
+
+section { scroll-margin-top:100px; }
+
+.section {
+ padding:85px 7%;
+}
+
+.section-head {
+ text-align:center;
+ margin-bottom:45px;
+}
+
+h2 {
+ font-family:'Cormorant Garamond',serif;
+ font-size:55px;
+ font-weight:500;
+ line-height:1.1;
+}
+
+h2 em { color:var(--gold); }
+
+.section-head p {
+ color:var(--muted);
+ font-size:13px;
+ margin-top:15px;
+}
+
+.about-grid {
+ max-width:1050px;
+ margin:auto;
+ display:grid;
+ grid-template-columns:1fr 1.1fr;
+ gap:55px;
+ align-items:center;
+}
+
+.about-mark {
+ min-height:320px;
+ background:linear-gradient(145deg,#f0e4d1,#fffaf1);
+ border:1px solid #c9ad82;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ flex-direction:column;
+}
+
+.about-mark .arabic { font-size:85px; }
+
+.about-mark span {
+ font-size:9px;
+ letter-spacing:3px;
+ color:var(--gold);
+}
+
+.about-copy h3 {
+ font-family:'Cormorant Garamond',serif;
+ font-size:36px;
+ font-weight:500;
+ margin-bottom:15px;
+}
+
+.about-copy p {
+ color:var(--muted);
+ font-size:13px;
+ line-height:2;
+ margin-bottom:13px;
+}
+
+.signature {
+ color:var(--gold);
+ font-family:'Cormorant Garamond',serif;
+ font-size:22px;
+ font-style:italic;
+}
+
+.gallery {
+ background:#f1e9dc;
+}
+
+.gallery-grid {
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:23px;
+ max-width:1180px;
+ margin:auto;
+}
+
+.work-card {
+ background:#fffdf8;
+ padding:11px;
+ border:1px solid #e4d6c1;
+ transition:.3s;
+}
+
+.work-card:hover {
+ transform:translateY(-6px);
+ box-shadow:0 15px 30px #49371e20;
+}
+
+.work-card img {
+ width:100%;
+ height:300px;
+ object-fit:cover;
+ display:block;
+}
+
+.work-card h3 {
+ font-family:'Cormorant Garamond',serif;
+ font-size:26px;
+ margin:13px 7px 2px;
+}
+
+.work-card p {
+ font-size:11px;
+ color:var(--muted);
+ margin:0 7px 10px;
+}
+
+.custom {
+ background:linear-gradient(120deg,#2f4136,#435142);
+ color:#fffaf1;
+ text-align:center;
+ padding:85px 20px;
+}
+
+.custom .kicker { color:#d5b783; }
+
+.custom h2 { color:#fffaf1; }
+
+.custom h2 em { color:#dfc18f; }
+
+.custom p {
+ max-width:590px;
+ margin:20px auto;
+ color:#e4ddcf;
+ font-size:13px;
+ line-height:2;
+}
+
+.social-grid {
+ max-width:1000px;
+ margin:40px auto;
+ display:grid;
+ grid-template-columns:repeat(4,1fr);
+ gap:17px;
+}
+
+.social-card {
+ min-height:170px;
+ padding:20px 10px;
+ background:#f7f0e5;
+ border:1px solid #e4d5bd;
+ text-align:center;
+ display:flex;
+ flex-direction:column;
+ align-items:center;
+ justify-content:center;
+ transition:.3s;
+}
+
+.social-card:hover {
+ background:var(--green);
+ color:white;
+ transform:translateY(-5px);
+}
+
+.social-symbol {
+ width:40px;
+ height:40px;
+ border:1px solid var(--gold);
+ border-radius:50%;
+ display:grid;
+ place-items:center;
+ color:var(--gold);
+ font-size:23px;
+ margin-bottom:10px;
+}
+
+.social-card strong {
+ font-family:'Cormorant Garamond',serif;
+ font-size:24px;
+}
+
+.social-card small {
+ color:var(--muted);
+ font-size:9px;
+ margin:5px 0;
+}
+
+.social-card b {
+ color:var(--gold);
+ font-size:9px;
+ letter-spacing:2px;
+}
+
+.social-card:hover small { color:#fff; }
+.social-card:hover b { color:#f1d5a5; }
+
+.contact-note {
+ text-align:center;
+ padding-top:30px;
+ border-top:1px solid #e9dfd0;
+}
+
+.contact-note h3 {
+ font-family:'Cormorant Garamond',serif;
+ font-size:34px;
+ font-weight:500;
+ margin:10px;
+}
+
+footer {
+ background:#293a30;
+ color:#eadbc2;
+ text-align:center;
+ padding:35px 15px;
+}
+
+footer strong {
+ font-family:'Cormorant Garamond',serif;
+ font-size:27px;
+ letter-spacing:4px;
+}
+
+footer p {
+ font-family:'Cormorant Garamond',serif;
+ font-style:italic;
+}
+
+footer small {
+ display:block;
+ margin-top:15px;
+ font-size:9px;
+}
+
+@media(max-width:850px) {
+ header {
+  flex-direction:column;
+ }
+ nav { justify-content:center; }
+ .hero {
+  grid-template-columns:1fr;
+  text-align:center;
+ }
+ .hero-photo { max-width:600px; margin:auto; }
+ .about-grid { grid-template-columns:1fr; }
+ .gallery-grid { grid-template-columns:repeat(2,1fr); }
+ .social-grid { grid-template-columns:repeat(2,1fr); }
+}
+
+@media(max-width:540px) {
+ .hero h1 { font-size:55px; }
+ .hero-photo img { height:300px; }
+ .gallery-grid { grid-template-columns:1fr; }
+ .social-grid { gap:10px; }
+ h2 { font-size:40px; }
+ nav { gap:12px; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="topline">
+ ARABIC CALLIGRAPHY ✧ HANDMADE ART ✧ CUSTOM DESIGNS
+</div>
+
+<header>
+ <a class="identity" href="#home">
+  <img src="logo.jpeg" alt="NOOR E QALAM Logo">
+  <span>
+   <strong>NOOR E QALAM</strong>
+   <small>CALLIGRAPHY STUDIO</small>
+  </span>
+ </a>
+
+ <nav>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#custom">Custom Orders</a>
+  <a href="#contact">Contact</a>
+ </nav>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+ <div>
+  <div class="kicker">A STUDIO OF TIMELESS ART</div>
+
+  <h1>Where Words<br>Become <em>Art.</em></h1>
+
+  <div class="arabic" dir="rtl">نُورُ الْقَلَم</div>
+
+  <p class="hero-copy">
+   Discover the beauty of Arabic calligraphy and meaningful
+   words, thoughtfully transformed into elegant artwork.
+   Every creation reflects creativity, beauty and a love
+   for artistic expression.
+  </p>
+
+  <a class="btn" href="#gallery">EXPLORE GALLERY</a>
+  <a class="btn secondary" href="#contact">CONTACT US</a>
+ </div>
+
+ <div class="hero-photo">
+  <img src="noor (1).jpeg" alt="Arabic Calligraphy Artwork">
+  <div class="hero-caption">
+   Beautiful words, thoughtfully crafted.
+  </div>
+ </div>
+</section>
+
+<div class="marquee">
+ <div class="arabic" dir="rtl">الْحَمْدُ لِلَّهِ</div>
+ <p>THE ART OF LETTERING · THE BEAUTY OF MEANING</p>
+</div>
+
+<section class="section" id="about">
+ <div class="section-head">
+  <div class="kicker">OUR STORY</div>
+  <h2>Created with Meaning.<br><em>Made with Heart.</em></h2>
+ </div>
+
+ <div class="about-grid">
+  <div class="about-mark">
+   <div class="arabic" dir="rtl">اقْرَأْ</div>
+   <span>ART · PATIENCE · CREATIVITY</span>
+  </div>
+
+  <div class="about-copy">
+   <h3>Welcome to NOOR E QALAM</h3>
+
+   <p>
+    NOOR E QALAM is a calligraphy studio inspired by
+    the grace of Arabic lettering and the beauty of art.
+   </p>
+
+   <p>
+    Our work includes Arabic calligraphy, meaningful
+    Ayat artwork, handmade frames, canvas pieces and
+    custom designs.
+   </p>
+
+   <p>
+    Every design is created with care, creativity and
+    attention to detail. We believe that beautiful
+    words deserve beautiful presentation.
+   </p>
+
+   <span class="signature">With love, NOOR E QALAM</span>
+  </div>
+ </div>
+</section>
+
+<section class="section gallery" id="gallery">
+ <div class="section-head">
+  <div class="kicker">A SELECTION OF OUR WORK</div>
+  <h2>The Art <em>Gallery</em></h2>
+  <p>Explore our calligraphy pieces and handmade creations.</p>
+ </div>
+
+ <div class="gallery-grid">
+
+  <div class="work-card">
+   <img src="noor (2).jpeg" alt="Calligraphy Frame">
+   <h3>Framed Calligraphy</h3>
+   <p>Elegant artwork for your favourite spaces.</p>
+  </div>
+
+  <div class="work-card">
+   <img src="noor (3).jpeg" alt="Calligraphy Collection">
+   <h3>Art Frame Collection</h3>
+   <p>A beautiful collection of meaningful designs.</p>
+  </div>
+
+  <div class="work-card">
+   <img src="noor (4).jpeg" alt="Alhamdulillah Artwork">
+   <h3>Alhamdulillah Artwork</h3>
+   <p>Bold lettering with a timeless finish.</p>
+  </div>
+
+  <div class="work-card">
+   <img src="noor (5).jpeg" alt="Handmade Calligraphy">
+   <h3>Handmade Frame Art</h3>
+   <p>Carefully created calligraphy pieces.</p>
+  </div>
+
+  <div class="work-card">
+   <img src="noor (6).jpeg" alt="Canvas Calligraphy">
+   <h3>Canvas Calligraphy</h3>
+   <p>Artistic lettering on canvas.</p>
+  </div>
+
+  <div class="work-card">
+   <img src="noor (7).jpeg" alt="Mini Calligraphy">
+   <h3>Mini Art Pieces</h3>
+   <p>Small creations with a lovely artistic touch.</p>
+  </div>
+
+ </div>
+</section>
+
+<section class="custom" id="custom">
+ <div class="kicker">MADE SPECIALLY FOR YOU</div>
+
+ <h2>Your Idea. <em>Our Creativity.</em></h2>
+
+ <p>
+  Have a design in mind? Contact us for customized
+  calligraphy artwork, personalised frames and creative
+  pieces made especially for you.
+ </p>
+
+ <a class="btn"
+ href="https://www.instagram.com/noor.e.qalam.786/"
+ target="_blank">
+ REQUEST A CUSTOM ORDER
+ </a>
+</section>
+
+<section class="section" id="contact">
+ <div class="section-head">
+  <div class="kicker">FOLLOW OUR JOURNEY</div>
+
+  <h2>Let's Stay <em>Connected.</em></h2>
+
+  <p>
+   Follow NOOR E QALAM for new artwork,
+   creative inspiration and studio updates.
+  </p>
+ </div>
+
+ <div class="social-grid">
+
+  <a class="social-card"
+  href="https://www.instagram.com/noor.e.qalam.786/"
+  target="_blank">
+   <span class="social-symbol">◎</span>
+   <strong>Instagram</strong>
+   <small>@noor.e.qalam.786</small>
+   <b>FOLLOW ALONG ↗</b>
+  </a>
+
+  <a class="social-card"
+  href="https://www.tiktok.com/@noor.e.qalam.786"
+  target="_blank">
+   <span class="social-symbol">♪</span>
+   <strong>TikTok</strong>
+   <small>@noor.e.qalam.786</small>
+   <b>WATCH OUR ART ↗</b>
+  </a>
+
+  <a class="social-card"
+  href="https://youtube.com/@nooreqalam786?si=Iv-TEe_o4Srb_ybo"
+  target="_blank">
+   <span class="social-symbol">▷</span>
+   <strong>YouTube</strong>
+   <small>NOOR E QALAM</small>
+   <b>SUBSCRIBE ↗</b>
+  </a>
+
+  <a class="social-card"
+  href="https://www.facebook.com/share/1JugEfuiFf/"
+  target="_blank">
+   <span class="social-symbol">f</span>
+   <strong>Facebook</strong>
+   <small>NOOR E QALAM</small>
+   <b>VISIT OUR PAGE ↗</b>
+  </a>
+
+ </div>
+
+ <div class="contact-note">
+  <div class="arabic" dir="rtl">فنٌّ يلامس القلب</div>
+
+  <h3>Let's Create Something Beautiful.</h3>
+
+  <a class="btn"
+  href="https://www.instagram.com/noor.e.qalam.786/"
+  target="_blank">
+   DM FOR ORDERS & ENQUIRIES
+  </a>
+ </div>
+</section>
+
+</main>
+
+<footer>
+ <strong>NOOR E QALAM</strong>
+ <p>Where Words Become Art.</p>
+ <small>© 2026 NOOR E QALAM · CALLIGRAPHY STUDIO</small>
+</footer>
+
+</body>
+</html>
